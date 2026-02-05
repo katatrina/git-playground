@@ -1,3 +1,4 @@
 Hello Git
 Learning Git is fun
 Git is awesome!
+This is a bugfix

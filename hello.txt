@@ -2,3 +2,4 @@ Hello Git
 Learning Git is fun
 Git is awesome!
 This is a change on main branch and it will cause a merge conflict.
+This is a bugfix
